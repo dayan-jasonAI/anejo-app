@@ -16,6 +16,8 @@ export const WEEKLY_LIMIT_MICRO = 50_000_000;
 // rise we have not copied in lets real spend sail past the $50 ceiling unnoticed — review
 // this table quarterly.
 const PRICES = {
+  // Anthropic Claude Sonnet 5.5 published base-token rate, verified 2026-12-15.
+  'claude-sonnet-5-5': { in: 2, out: 10 },
   'claude-sonnet-5': { in: 2, out: 10 },     // current workhorse (2026-08-28): newer AND cheaper than 4-6
   'claude-sonnet-4-6': { in: 3, out: 15 },   // retired id — kept so historical spend rows still price
   'claude-sonnet-4-5': { in: 3, out: 15 },   // retired id — kept so historical spend rows still price
